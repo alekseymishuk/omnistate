@@ -1,6 +1,7 @@
 import React from 'react'
 import { Link } from "react-router-dom"
 import '@fortawesome/fontawesome-free/css/all.min.css';
+import logo from '../../images/logo.png';
 
 import './Footer.css'
 
@@ -10,10 +11,7 @@ const Footer= () => {
           <div className="top">
             <div className="top-left">
               <h3 className="cl-blue">
-                <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="9" cy="16" r="8" stroke="#006EFF"/>
-                        <circle cx="9" cy="16" r="4" stroke="#006EFF" strokeWidth="3"/>
-                    </svg>   
+                <img src={logo} alt="RoyalCity logo" width="40" height="45" className="logo-img"/>
                 RoyalCity
               </h3>
               <p>The real estate investment that uses blockchain to revolutionise the sector from as little as $10.

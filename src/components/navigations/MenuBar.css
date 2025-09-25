@@ -47,7 +47,8 @@
 }
   
 .header .logo {
-    display: block;
+    display: flex;
+    align-items: center;
     float: left;
     font: normal 2em Jost;
     padding: 10px 20px;

@@ -7,7 +7,7 @@ const Header = () => {
         <React.Fragment>
             <header className="bg-image">
                 <div className="bg-container">
-                    <h1 style={{ color: 'white', fontSize: '60px' }}>
+                    <h1 style={{ color: 'white', backgroundColor: '#006eff94', fontSize: '60px' }}>
                       Invest and Trade in Real Estate with Cryptocurrency
                     </h1>                
                     {/* <p style={{ color: 'blue', fontSize: '30px' }}>

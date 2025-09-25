@@ -1,4 +1,5 @@
 import React from 'react';
+import logo from '../../images/logo.png';
 
 import './MenuBar.css'
 
@@ -8,12 +9,9 @@ const MenuBar = () => {
         <nav className="header">
             <div className="nav-wrapper">
                 <a className="logo" href='/'>
-                    <svg width="30" height="35" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="15" cy="20" r="10" stroke="#006EFF"/>
-                        <circle cx="15" cy="20" r="6" stroke="#006EFF" strokeWidth="3"/>
-                    </svg>                 
+                    <img src={logo} alt="RoyalCity logo" width="60" height="65" className="logo-img"/>                 
                     RoyalCity
-                    </a>
+                </a>
                 <input className="menu-btn" type="checkbox" id="menu-btn"/>
                 <label className="menu-icon" htmlFor="menu-btn"><span className="navicon"></span></label>
 
